@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+  <title>Bonucci — Pizzas al molde caseras en Lago Rapel</title>
+  <meta name="description" content="Pizzas al molde caseras, arma tu pizza, salsas artesanales y repostería por encargo en Lago Rapel. Abierto viernes a domingo. Pide directo por WhatsApp.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Bonucci">
+  <meta property="og:title" content="Bonucci — Pizzas al molde caseras en Lago Rapel">
+  <meta property="og:description" content="Pizzas al molde caseras, arma tu pizza, salsas artesanales y repostería por encargo en Lago Rapel. Abierto viernes a domingo. Pide directo por WhatsApp.">
+  <meta property="og:image" content="./assets/images/hero-pizza-molde.webp">
+  <meta property="og:image:alt" content="Pizza al molde casera Bonucci recién salida del horno en Lago Rapel">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bonucci — Pizzas al molde caseras en Lago Rapel">
+  <meta name="twitter:description" content="Pizzas al molde caseras, arma tu pizza, salsas artesanales y repostería por encargo en Lago Rapel. Abierto viernes a domingo. Pide directo por WhatsApp.">
+  <meta name="twitter:image" content="./assets/images/hero-pizza-molde.webp">
+  <meta name="twitter:image:alt" content="Pizza al molde casera Bonucci recién salida del horno en Lago Rapel">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+  <!-- Navbar sticky -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <a class="brand" href="#inicio" aria-label="Bonucci inicio">Bonucci</a>
+
+        <button
+          type="button"
+          id="open-cart-btn"
+          class="btn btn-primary btn-cart"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <span>Pedido</span>
+          <span class="cart-count-badge">(<span id="nav-cart-count">0</span>)</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#pizzas">Pizzas al molde</a></li>
+          <li><a class="nav-link" href="#arma-la-tuya">Arma la tuya</a></li>
+          <li><a class="nav-link" href="#info">Dudas</a></li>
+          <li><a class="nav-link" href="#reposteria">Repostería</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow-badge">Lago Rapel · Viernes a domingo</p>
+          <h1 id="hero-title" class="hero-title">Pizzas al molde caseras, recién salidas del horno.</h1>
+          <p class="hero-lead">
+            Masa hecha en casa, ingredientes generosos y salsas artesanales de ciboulette, ají perejil y BBQ para disfrutar el fin de semana.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#pizzas">Ver Pizzas</a>
+            <a class="btn btn-secondary btn-lg" href="#arma-la-tuya">Arma la tuya</a>
+          </div>
+        </div>
+
+        <figure class="hero-photo-frame">
+          <img
+            src="./assets/images/hero-pizza-molde.webp"
+            alt="Pizza al molde casera Bonucci"
+            class="hero-photo"
+            width="600"
+            height="580"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- Promo -->
+    <section id="promo" class="section section-promo" aria-labelledby="promo-title">
+      <div class="container">
+        <article class="promo-card">
+          <figure class="promo-photo-frame">
+            <img
+              src="./assets/images/promo-dos-pizzas-bebida.webp"
+              alt="Promoción 2 pizzas variedades y bebida 1.25 L"
+              class="promo-photo"
+              width="440"
+              height="330"
+            >
+          </figure>
+
+          <div class="promo-info">
+            <p class="promo-kicker">Promo fin de semana</p>
+            <h2 id="promo-title" class="promo-name">2 Pizzas Variedades + Bebida 1.25 L</h2>
+            <p class="promo-desc">
+              Elige dos variedades entre Muzza, Pepperoni, Vegetariana, Pollo Champiñón o Napolitana. Incluye bebida de 1.25 L.
+            </p>
+          </div>
+
+          <div class="promo-actions">
+            <p class="promo-price">$13.000</p>
+            <button
+              type="button"
+              id="add-promo-btn"
+              class="btn btn-primary"
+              data-add-promo
+              data-id="promo-fin-de-semana"
+              data-name="Promo: 2 Pizzas Variedades + Bebida 1.25 L"
+              data-price="13000"
+            >
+              + Agregar promo
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pizzas al molde -->
+    <section id="pizzas" class="section" aria-labelledby="pizzas-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pizzas-title" class="section-title">Nuestras pizzas al molde</h2>
+          <p class="section-subtitle">Preparadas al momento con masa casera de fermentación lenta, salsa de tomate y mozzarella.</p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-product-id="muzza">
+            <figure class="product-photo-frame">
+              <img
+                src="./assets/images/pizza-muzza.webp"
+                alt="Pizza al molde de mozzarella"
+                class="product-photo"
+                width="400"
+                height="300"
+              >
+            </figure>
+            <h3 class="product-title">Muzza</h3>
+            <p class="product-desc">
+              Salsa de tomate casera, generosa capa de queso mozzarella fundido y toque de orégano.
+            </p>
+            <div class="product-card-footer">
+              <span class="product-price">$5.000</span>
+              <button
+                type="button"
+                class="btn btn-outline-accent btn-sm"
+                data-add-item
+                data-id="muzza"
+                data-name="Pizza Muzza"
+                data-price="5000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="pepperoni">
+            <figure class="product-photo-frame">
+              <img
+                src="./assets/images/pizza-pepperoni.webp"
+                alt="Pizza de pepperoni"
+                class="product-photo"
+                width="400"
+                height="300"
+              >
+            </figure>
+            <h3 class="product-title">Pepperoni</h3>
+            <p class="product-desc">
+              Base de tomate artesanal, mozzarella fundida y crujientes láminas de pepperoni dorado al horno.
+            </p>
+            <div class="product-card-footer">
+              <span class="product-price">$6.000</span>
+              <button
+                type="button"
+                class="btn btn-outline-accent btn-sm"
+                data-add-item
+                data-id="pepperoni"
+                data-name="Pizza Pepperoni"
+                data-price="6000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="vegetariana">
+            <figure class="product-photo-frame">
+              <img
+                src="./assets/images/pizza-vegetariana.webp"
+                alt="Pizza vegetariana"
+                class="product-photo"
+                width="400"
+                height="300"
+              >
+            </figure>
+            <h3 class="product-title">Vegetariana</h3>
+            <p class="product-desc">
+              Salsa de tomate, mozzarella y mix fresco de pimentón, champiñones, cebolla morada, choclo y aceitunas.
+            </p>
+            <div class="product-card-footer">
+              <span class="product-price">$6.000</span>
+              <button
+                type="button"
+                class="btn btn-outline-accent btn-sm"
+                data-add-item
+                data-id="vegetariana"
+                data-name="Pizza Vegetariana"
+                data-price="6000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="pollo-champinon">
+            <figure class="product-photo-frame">
+              <img
+                src="./assets/images/pizza-pollo-champinon.webp"
+                alt="Pizza de pollo y champiñones"
+                class="product-photo"
+                width="400"
+                height="300"
+              >
+            </figure>
+            <h3 class="product-title">Pollo Champiñón</h3>
+            <p class="product-desc">
+              Salsa de tomate casera, mozzarella, trozos jugosos de pollo sazonado y champiñones frescos laminados.
+            </p>
+            <div class="product-card-footer">
+              <span class="product-price">$6.000</span>
+              <button
+                type="button"
+                class="btn btn-outline-accent btn-sm"
+                data-add-item
+                data-id="pollo-champinon"
+                data-name="Pizza Pollo Champiñón"
+                data-price="6000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="napolitana">
+            <figure class="product-photo-frame">
+              <img
+                src="./assets/images/pizza-napolitana.webp"
+                alt="Pizza napolitana con tomate y albahaca"
+                class="product-photo"
+                width="400"
+                height="300"
+              >
+            </figure>
+            <h3 class="product-title">Napolitana</h3>
+            <p class="product-desc">
+              Salsa de tomate, mozzarella, rodajas de tomate fresco, suave toque de ajo, aceitunas y orégano.
+            </p>
+            <div class="product-card-footer">
+              <span class="product-price">$6.000</span>
+              <button
+                type="button"
+                class="btn btn-outline-accent btn-sm"
+                data-add-item
+                data-id="napolitana"
+                data-name="Pizza Napolitana"
+                data-price="6000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card product-card-custom">
+            <p class="product-custom-kicker">Personalizada</p>
+            <h3 class="product-title">¿Prefieres elegir los ingredientes?</h3>
+            <p class="product-desc">
+              Arma tu pizza al molde con base de salsa de tomate, mozzarella y hasta 3 ingredientes a elección.
+            </p>
+            <div class="product-card-footer">
+              <span class="product-price">$6.000</span>
+              <a class="btn btn-primary btn-sm" href="#arma-la-tuya">Armar la mía</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Arma la tuya -->
+    <section id="arma-la-tuya" class="section" aria-labelledby="custom-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Personalizada</p>
+          <h2 id="custom-title" class="section-title">Arma la tuya</h2>
+          <p class="section-subtitle">
+            Base de masa al molde con salsa de tomate y mozzarella por $6.000. Incluye hasta 3 ingredientes a elección.
+          </p>
+        </div>
+
+        <form id="custom-pizza-form" class="builder-card">
+          <div class="builder-main">
+            <fieldset class="builder-fieldset">
+              <legend class="builder-legend">
+                <span>1. Elige hasta 3 ingredientes base</span>
+                <span id="custom-ingredients-count" class="tag tag-support">0 / 3 seleccionados</span>
+              </legend>
+
+              <div class="chips-grid" id="custom-ingredients-list">
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Pepperoni">
+                  <span>Pepperoni</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Pollo">
+                  <span>Pollo</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Jamón">
+                  <span>Jamón</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Champiñón">
+                  <span>Champiñón</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Tomate fresco">
+                  <span>Tomate fresco</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Choclo">
+                  <span>Choclo</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Aceitunas">
+                  <span>Aceitunas</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Pimentón">
+                  <span>Pimentón</span>
+                </label>
+                <label class="choice-chip">
+                  <input type="checkbox" name="ingredient" value="Cebolla morada">
+                  <span>Cebolla morada</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="builder-fieldset">
+              <legend class="builder-legend">
+                <span>2. Extras opcionales</span>
+              </legend>
+              <div class="extras-inline-grid">
+                <label class="choice-card">
+                  <input type="checkbox" id="custom-extra-mozzarella" name="extraMozzarella" value="1000">
+                  <span class="choice-card-content">
+                    <span class="choice-card-title">Extra mozzarella</span>
+                    <span class="choice-card-price">+$1.000</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" id="custom-extra-ingredient" name="extraIngredient" value="500">
+                  <span class="choice-card-content">
+                    <span class="choice-card-title">Ingrediente extra (4º ingrediente)</span>
+                    <span class="choice-card-price">+$500</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="builder-fieldset">
+              <legend class="builder-legend">
+                <span>3. Salsa casera y notas</span>
+              </legend>
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="custom-sauce">Salsa casera</label>
+                  <select id="custom-sauce" name="sauce" class="field-control">
+                    <option value="Sin salsa">Sin salsa</option>
+                    <option value="Ciboulette">Ciboulette</option>
+                    <option value="Ají perejil">Ají perejil</option>
+                    <option value="BBQ">BBQ</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="custom-notes">Nota o detalle</label>
+                  <input
+                    id="custom-notes"
+                    name="notes"
+                    type="text"
+                    class="field-control"
+                    placeholder="Ej: orégano extra, bien horneada"
+                  >
+                </div>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="builder-summary" aria-label="Resumen de tu pizza">
+            <h3 class="summary-title">Tu pizza al molde</h3>
+            <ul class="summary-list">
+              <li>
+                <span>Base (tomate + mozzarella)</span>
+                <strong>$6.000</strong>
+              </li>
+              <li>
+                <span>Ingredientes</span>
+                <strong id="custom-summary-ingredients">Hasta 3 a elección</strong>
+              </li>
+              <li>
+                <span>Extras</span>
+                <strong id="custom-summary-extras">$0</strong>
+              </li>
+            </ul>
+
+            <div class="summary-total-row">
+              <span>Total estimado</span>
+              <strong id="custom-pizza-total" class="summary-total-price">$6.000</strong>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg">
+              Agregar mi pizza
+            </button>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- Dudas / Antes de pedir -->
+    <section id="info" class="section" aria-labelledby="info-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Cómo funciona</p>
+          <h2 id="info-title" class="section-title">Antes de pedir</h2>
+          <p class="section-subtitle">Información rápida de horarios, entrega y envío de tu pedido.</p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <p class="info-kicker">Horarios</p>
+            <h3 class="info-card-title">Viernes a domingo</h3>
+            <p class="info-card-text">
+              Preparamos todas nuestras pizzas al molde al momento durante el fin de semana en Lago Rapel.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-kicker">Ubicación y entrega</p>
+            <h3 class="info-card-title">Retiro o despacho en Lago Rapel</h3>
+            <p class="info-card-text">
+              Arma tu carrito, elige tus salsas caseras y coordina retiro o entrega en sector al enviar tu pedido.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-kicker">Cómo funciona</p>
+            <h3 class="info-card-title">Mensaje listo a WhatsApp</h3>
+            <p class="info-card-text">
+              Elige tus pizzas arriba y se genera tu resumen automático con ítems, notas y total estimado al +56 9 9869 5236.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Repostería por encargo (Encargos adicionales) -->
+    <section id="reposteria" class="section" aria-labelledby="reposteria-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Encargos adicionales</p>
+          <h2 id="reposteria-title" class="section-title">Repostería artesanal por encargo</h2>
+          <p class="section-subtitle">Además de nuestras pizzas de fin de semana, horneamos repostería casera a pedido desde $5.000.</p>
+        </div>
+
+        <div class="products-grid products-grid-3">
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="tag tag-support">Por encargo</span>
+              <span class="product-price">Desde $5.000</span>
+            </div>
+            <h3 class="product-title">Tortas caseras</h3>
+            <p class="product-desc">
+              Preparadas a pedido con ingredientes frescos para celebraciones familiares y reuniones en Lago Rapel.
+            </p>
+            <div class="product-card-actions">
+              <button
+                type="button"
+                class="btn btn-secondary btn-full"
+                data-add-item
+                data-id="encargo-torta"
+                data-name="Encargo: Torta artesanal (desde)"
+                data-price="5000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="tag tag-support">Por encargo</span>
+              <span class="product-price">Desde $5.000</span>
+            </div>
+            <h3 class="product-title">Queques artesanales</h3>
+            <p class="product-desc">
+              Horneados en casa, esponjosos y perfectos para la once o el desayuno del fin de semana.
+            </p>
+            <div class="product-card-actions">
+              <button
+                type="button"
+                class="btn btn-secondary btn-full"
+                data-add-item
+                data-id="encargo-queque"
+                data-name="Encargo: Queque artesanal (desde)"
+                data-price="5000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="tag tag-support">Por encargo</span>
+              <span class="product-price">Desde $5.000</span>
+            </div>
+            <h3 class="product-title">Pan de pascua artesanal</h3>
+            <p class="product-desc">
+              Receta casera llena de sabor, especias y frutos seleccionados, hecho a pedido.
+            </p>
+            <div class="product-card-actions">
+              <button
+                type="button"
+                class="btn btn-secondary btn-full"
+                data-add-item
+                data-id="encargo-pan-pascua"
+                data-name="Encargo: Pan de pascua artesanal (desde)"
+                data-price="5000"
+              >
+                + Agregar
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="section section-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-content">
+            <h2 id="cta-title" class="cta-title">¿Listo para pedir o tienes una consulta?</h2>
+            <p class="cta-desc">
+              Agrega tus pizzas arriba para armar el resumen automático o escríbenos directo por disponibilidad y repostería por encargo.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#pizzas">Ver Pizzas</a>
+            <a
+              class="btn btn-secondary"
+              href="https://wa.me/56998695236"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barra inferior persistente cuando haya ítems -->
+    <div id="sticky-cart-bar" class="sticky-cart-bar" hidden aria-live="polite">
+      <div class="container">
+        <div class="sticky-cart-bar-inner">
+          <div class="sticky-cart-info">
+            <span id="bar-cart-summary" class="sticky-cart-items">0 productos</span>
+            <span class="sticky-cart-dot" aria-hidden="true">&middot;</span>
+            <strong id="bar-cart-total" class="sticky-cart-price">$0</strong>
+          </div>
+          <button type="button" id="bar-open-cart-btn" class="btn btn-primary">
+            Ver pedido
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <a class="footer-brand" href="#inicio" aria-label="Bonucci inicio">Bonucci</a>
+        <ul class="footer-details">
+          <li>Pizzas al molde 100% caseras</li>
+          <li>Lago Rapel</li>
+          <li>Viernes a domingo</li>
+          <li>
+            WhatsApp
+            <a
+              class="footer-inline-link"
+              href="https://wa.me/56998695236"
+              target="_blank"
+              rel="noopener noreferrer"
+            >+56 9 9869 5236</a>
+          </li>
+          <li>Instagram <strong>@bonuccipizzeria</strong></li>
+        </ul>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navegación pie de página">
+        <ul class="footer-nav-list">
+          <li><a class="footer-nav-link" href="#pizzas">Pizzas al molde</a></li>
+          <li><a class="footer-nav-link" href="#arma-la-tuya">Arma la tuya</a></li>
+          <li><a class="footer-nav-link" href="#info">Dudas</a></li>
+          <li><a class="footer-nav-link" href="#reposteria">Repostería</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Backdrop del drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+  <!-- Drawer lateral unificado -->
+  <aside
+    id="cart-drawer"
+    class="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <h2 id="cart-drawer-title" class="drawer-title">Tu pedido</h2>
+      <button
+        type="button"
+        id="close-cart-btn"
+        class="btn-icon"
+        aria-label="Cerrar panel de pedido"
+      >
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <div id="cart-empty-state" class="cart-empty">
+        <p class="cart-empty-title">Tu pedido está vacío</p>
+        <p class="cart-empty-text">Agrega una promo, una pizza al molde o arma la tuya para enviarlo por WhatsApp.</p>
+      </div>
+
+      <ul id="cart-items-list" class="cart-items-list" aria-label="Productos en tu pedido"></ul>
+
+      <form id="checkout-form" class="checkout-form" hidden>
+        <div id="promo-config-group" class="checkout-fieldset promo-drawer-config" hidden>
+          <p class="field-label promo-drawer-title">Pizzas de tu Promo Fin de Semana</p>
+          <p class="promo-drawer-hint">Elige o cambia las dos variedades incluidas en tu promoción:</p>
+          <div class="promo-drawer-grid">
+            <div class="field-group">
+              <label class="field-label" for="promo-pizza-1">Primera pizza</label>
+              <select id="promo-pizza-1" name="promoPizza1" class="field-control" data-custom-select>
+                <option value="Muzza">Muzza</option>
+                <option value="Pepperoni">Pepperoni</option>
+                <option value="Vegetariana">Vegetariana</option>
+                <option value="Pollo Champiñón">Pollo Champiñón</option>
+                <option value="Napolitana">Napolitana</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="promo-pizza-2">Segunda pizza</label>
+              <select id="promo-pizza-2" name="promoPizza2" class="field-control" data-custom-select>
+                <option value="Pepperoni">Pepperoni</option>
+                <option value="Muzza">Muzza</option>
+                <option value="Vegetariana">Vegetariana</option>
+                <option value="Pollo Champiñón">Pollo Champiñón</option>
+                <option value="Napolitana">Napolitana</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <fieldset class="checkout-fieldset">
+          <legend class="field-label">Modalidad de entrega</legend>
+          <div class="mode-selector">
+            <label class="mode-option">
+              <input type="radio" name="deliveryMode" value="Retiro" checked>
+              <span>Retiro</span>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="deliveryMode" value="Despacho">
+              <span>Despacho</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="field-group">
+          <label class="field-label" for="customer-name">Tu nombre</label>
+          <input
+            id="customer-name"
+            name="customerName"
+            type="text"
+            class="field-control"
+            placeholder="Ej: Camila Soto"
+            required
+          >
+        </div>
+
+        <div class="field-group" id="delivery-address-group" hidden>
+          <label class="field-label" for="customer-address">Dirección o sector en Lago Rapel</label>
+          <input
+            id="customer-address"
+            name="customerAddress"
+            type="text"
+            class="field-control"
+            placeholder="Ej: Sector El Manzano, Parcela 12"
+          >
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="order-salsa">Salsa casera incluida / adicional</label>
+          <select id="order-salsa" name="orderSalsa" class="field-control">
+            <option value="">Ninguna / Ya indicada en ítems</option>
+            <option value="Ciboulette">Ciboulette</option>
+            <option value="Ají perejil">Ají perejil</option>
+            <option value="BBQ">BBQ</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="order-notes">Notas para tu pedido</label>
+          <textarea
+            id="order-notes"
+            name="orderNotes"
+            rows="2"
+            class="field-control"
+            placeholder="Ej: hora aproximada, detalle de ingrediente extra o encargo..."
+          ></textarea>
+        </div>
+      </form>
+    </div>
+
+    <div id="drawer-footer" class="drawer-footer" hidden>
+      <div class="drawer-total-row">
+        <span>Total estimado</span>
+        <strong id="drawer-cart-total" class="drawer-total-price">$0</strong>
+      </div>
+
+      <button type="submit" form="checkout-form" id="send-whatsapp-btn" class="btn btn-primary btn-full btn-lg">
+        Enviar pedido por WhatsApp
+      </button>
+      <button type="button" id="clear-cart-btn" class="btn btn-ghost btn-full">
+        Vaciar pedido
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast de confirmación breve -->
+  <div id="cart-toast" class="cart-toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
